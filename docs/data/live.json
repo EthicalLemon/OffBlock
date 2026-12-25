@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T19:17:07.220Z",
- "source_updated": "Fri Dec 25 19:16:44 2026 GMT",
+ "updated": "2026-12-25T23:28:56.048Z",
+ "source_updated": "Fri Dec 25 23:28:05 2026 GMT",
  "hubs": [
   "ATL",
   "DFW",
@@ -41,7 +41,7 @@
    "detail": "reopens May 28 at 16:00 UTC.",
    "key": "LAX|AIRPORT_CLOSURE",
    "first_seen": "2026-11-12T10:27:34.268Z",
-   "last_seen": "2026-12-25T19:17:07.220Z"
+   "last_seen": "2026-12-25T23:28:56.048Z"
   },
   {
    "airport": "HNL",
@@ -50,7 +50,7 @@
    "detail": "reopens Dec 29 at 18:00 UTC.",
    "key": "HNL|AIRPORT_CLOSURE",
    "first_seen": "2026-11-26T15:46:24.830Z",
-   "last_seen": "2026-12-25T19:17:07.220Z"
+   "last_seen": "2026-12-25T23:28:56.048Z"
   },
   {
    "airport": "SAN",
@@ -59,7 +59,7 @@
    "detail": "reopens Jan 01 at 08:00 UTC.",
    "key": "SAN|AIRPORT_CLOSURE",
    "first_seen": "2026-11-12T10:27:34.268Z",
-   "last_seen": "2026-12-25T19:17:07.220Z"
+   "last_seen": "2026-12-25T23:28:56.048Z"
   },
   {
    "airport": "LAS",
@@ -68,288 +68,288 @@
    "detail": "reopens Jan 27 at 23:00 UTC.",
    "key": "LAS|AIRPORT_CLOSURE",
    "first_seen": "2026-11-12T10:27:34.268Z",
-   "last_seen": "2026-12-25T19:17:07.220Z"
+   "last_seen": "2026-12-25T23:28:56.048Z"
   }
  ],
  "weather": {
   "ATL": {
    "cat": "VFR",
-   "wind": 10,
-   "gust": null,
-   "vis": "10+",
-   "ceiling": null,
-   "wx": null,
-   "obs": 1798224720
-  },
-  "AUS": {
-   "cat": "VFR",
-   "wind": 14,
-   "gust": 22,
-   "vis": "10+",
-   "ceiling": null,
-   "wx": null,
-   "obs": 1798224780
-  },
-  "BNA": {
-   "cat": "VFR",
-   "wind": 9,
-   "gust": 15,
-   "vis": "10+",
-   "ceiling": null,
-   "wx": null,
-   "obs": 1798224780
-  },
-  "BOS": {
-   "cat": "VFR",
-   "wind": 17,
-   "gust": 27,
-   "vis": "10+",
-   "ceiling": 10000,
-   "wx": null,
-   "obs": 1798224840
-  },
-  "BWI": {
-   "cat": "VFR",
-   "wind": 18,
-   "gust": 29,
-   "vis": "10+",
-   "ceiling": null,
-   "wx": null,
-   "obs": 1798224840
-  },
-  "CLT": {
-   "cat": "VFR",
-   "wind": 10,
-   "gust": 16,
-   "vis": "10+",
-   "ceiling": null,
-   "wx": null,
-   "obs": 1798224720
-  },
-  "DCA": {
-   "cat": "VFR",
-   "wind": 18,
-   "gust": 26,
-   "vis": "10+",
-   "ceiling": null,
-   "wx": null,
-   "obs": 1798224720
-  },
-  "DEN": {
-   "cat": "VFR",
    "wind": 5,
    "gust": null,
    "vis": "10+",
-   "ceiling": 22000,
-   "wx": null,
-   "obs": 1798224780
-  },
-  "DFW": {
-   "cat": "VFR",
-   "wind": 15,
-   "gust": null,
-   "vis": "10+",
    "ceiling": null,
    "wx": null,
-   "obs": 1798224780
+   "obs": 1798239120
   },
-  "DTW": {
-   "cat": "VFR",
-   "wind": 19,
-   "gust": 28,
-   "vis": "10+",
-   "ceiling": 25000,
-   "wx": null,
-   "obs": 1798224780
-  },
-  "EWR": {
-   "cat": "VFR",
-   "wind": 19,
-   "gust": 26,
-   "vis": "10+",
-   "ceiling": 5500,
-   "wx": null,
-   "obs": 1798224660
-  },
-  "FLL": {
-   "cat": "VFR",
-   "wind": 17,
-   "gust": 25,
-   "vis": "10+",
-   "ceiling": 21000,
-   "wx": null,
-   "obs": 1798224780
-  },
-  "IAD": {
-   "cat": "VFR",
-   "wind": 12,
-   "gust": null,
-   "vis": "10+",
-   "ceiling": null,
-   "wx": null,
-   "obs": 1798224720
-  },
-  "IAH": {
-   "cat": "VFR",
-   "wind": 12,
-   "gust": 18,
-   "vis": "10+",
-   "ceiling": null,
-   "wx": null,
-   "obs": 1798224780
-  },
-  "JFK": {
-   "cat": "VFR",
-   "wind": 22,
-   "gust": 34,
-   "vis": "10+",
-   "ceiling": 5500,
-   "wx": null,
-   "obs": 1798224660
-  },
-  "LAS": {
-   "cat": "VFR",
-   "wind": 4,
-   "gust": null,
-   "vis": "10+",
-   "ceiling": null,
-   "wx": null,
-   "obs": 1798224960
-  },
-  "LAX": {
-   "cat": "VFR",
-   "wind": 9,
-   "gust": null,
-   "vis": "10+",
-   "ceiling": null,
-   "wx": null,
-   "obs": 1798224780
-  },
-  "LGA": {
-   "cat": "VFR",
-   "wind": 18,
-   "gust": 34,
-   "vis": "10+",
-   "ceiling": 5000,
-   "wx": null,
-   "obs": 1798224660
-  },
-  "MCO": {
-   "cat": "VFR",
-   "wind": 10,
-   "gust": null,
-   "vis": "10+",
-   "ceiling": 14000,
-   "wx": null,
-   "obs": 1798224780
-  },
-  "MDW": {
-   "cat": "VFR",
-   "wind": 12,
-   "gust": 22,
-   "vis": "10+",
-   "ceiling": null,
-   "wx": null,
-   "obs": 1798224780
-  },
-  "MIA": {
-   "cat": "VFR",
-   "wind": 14,
-   "gust": 23,
-   "vis": "10+",
-   "ceiling": 10000,
-   "wx": null,
-   "obs": 1798224780
-  },
-  "MSP": {
-   "cat": "VFR",
-   "wind": 8,
-   "gust": null,
-   "vis": "10+",
-   "ceiling": 25000,
-   "wx": null,
-   "obs": 1798224780
-  },
-  "ORD": {
-   "cat": "VFR",
-   "wind": 9,
-   "gust": 21,
-   "vis": "10+",
-   "ceiling": 25000,
-   "wx": null,
-   "obs": 1798224660
-  },
-  "PHL": {
-   "cat": "VFR",
-   "wind": 14,
-   "gust": 25,
-   "vis": "10+",
-   "ceiling": 6000,
-   "wx": null,
-   "obs": 1798224840
-  },
-  "PHX": {
-   "cat": "VFR",
-   "wind": 4,
-   "gust": null,
-   "vis": "10+",
-   "ceiling": null,
-   "wx": null,
-   "obs": 1798224660
-  },
-  "SAN": {
-   "cat": "VFR",
-   "wind": 0,
-   "gust": null,
-   "vis": "10+",
-   "ceiling": null,
-   "wx": null,
-   "obs": 1798224660
-  },
-  "SEA": {
+  "AUS": {
    "cat": "VFR",
    "wind": 13,
-   "gust": null,
-   "vis": "10+",
-   "ceiling": 16000,
-   "wx": null,
-   "obs": 1798224780
-  },
-  "SFO": {
-   "cat": "VFR",
-   "wind": 7,
-   "gust": null,
+   "gust": 19,
    "vis": "10+",
    "ceiling": null,
    "wx": null,
-   "obs": 1798224960
+   "obs": 1798239180
   },
-  "SLC": {
+  "BNA": {
    "cat": "VFR",
    "wind": 6,
    "gust": null,
    "vis": "10+",
-   "ceiling": 9000,
+   "ceiling": null,
    "wx": null,
-   "obs": 1798224840
+   "obs": 1798239180
   },
-  "TPA": {
+  "BOS": {
+   "cat": "VFR",
+   "wind": 14,
+   "gust": 21,
+   "vis": "10+",
+   "ceiling": null,
+   "wx": null,
+   "obs": 1798239240
+  },
+  "BWI": {
+   "cat": "VFR",
+   "wind": 6,
+   "gust": null,
+   "vis": "10+",
+   "ceiling": null,
+   "wx": null,
+   "obs": 1798239240
+  },
+  "CLT": {
+   "cat": "VFR",
+   "wind": 5,
+   "gust": null,
+   "vis": "10+",
+   "ceiling": null,
+   "wx": null,
+   "obs": 1798239120
+  },
+  "DCA": {
+   "cat": "VFR",
+   "wind": 4,
+   "gust": null,
+   "vis": "10+",
+   "ceiling": null,
+   "wx": null,
+   "obs": 1798239120
+  },
+  "DEN": {
    "cat": "VFR",
    "wind": 8,
    "gust": null,
    "vis": "10+",
    "ceiling": 20000,
    "wx": null,
-   "obs": 1798224780
+   "obs": 1798239180
+  },
+  "DFW": {
+   "cat": "VFR",
+   "wind": 19,
+   "gust": 30,
+   "vis": "10+",
+   "ceiling": 25000,
+   "wx": null,
+   "obs": 1798239180
+  },
+  "DTW": {
+   "cat": "VFR",
+   "wind": 14,
+   "gust": null,
+   "vis": "10+",
+   "ceiling": null,
+   "wx": null,
+   "obs": 1798239180
+  },
+  "EWR": {
+   "cat": "VFR",
+   "wind": 12,
+   "gust": 20,
+   "vis": "10+",
+   "ceiling": 5500,
+   "wx": null,
+   "obs": 1798239060
+  },
+  "FLL": {
+   "cat": "VFR",
+   "wind": 12,
+   "gust": null,
+   "vis": "10+",
+   "ceiling": null,
+   "wx": null,
+   "obs": 1798239180
+  },
+  "IAD": {
+   "cat": "VFR",
+   "wind": 5,
+   "gust": null,
+   "vis": "10+",
+   "ceiling": null,
+   "wx": null,
+   "obs": 1798239120
+  },
+  "IAH": {
+   "cat": "VFR",
+   "wind": 8,
+   "gust": null,
+   "vis": "10+",
+   "ceiling": null,
+   "wx": null,
+   "obs": 1798239180
+  },
+  "JFK": {
+   "cat": "VFR",
+   "wind": 19,
+   "gust": 28,
+   "vis": "10+",
+   "ceiling": null,
+   "wx": null,
+   "obs": 1798239060
+  },
+  "LAS": {
+   "cat": "VFR",
+   "wind": 6,
+   "gust": null,
+   "vis": "10+",
+   "ceiling": null,
+   "wx": null,
+   "obs": 1798239360
+  },
+  "LAX": {
+   "cat": "VFR",
+   "wind": 8,
+   "gust": null,
+   "vis": "10+",
+   "ceiling": null,
+   "wx": null,
+   "obs": 1798239180
+  },
+  "LGA": {
+   "cat": "VFR",
+   "wind": 15,
+   "gust": 28,
+   "vis": "10+",
+   "ceiling": 5500,
+   "wx": null,
+   "obs": 1798239060
+  },
+  "MCO": {
+   "cat": "VFR",
+   "wind": 7,
+   "gust": null,
+   "vis": "10+",
+   "ceiling": 30000,
+   "wx": null,
+   "obs": 1798239180
+  },
+  "MDW": {
+   "cat": "VFR",
+   "wind": 10,
+   "gust": 21,
+   "vis": "10+",
+   "ceiling": null,
+   "wx": null,
+   "obs": 1798239180
+  },
+  "MIA": {
+   "cat": "VFR",
+   "wind": 6,
+   "gust": 17,
+   "vis": "10+",
+   "ceiling": 25000,
+   "wx": null,
+   "obs": 1798239180
+  },
+  "MSP": {
+   "cat": "VFR",
+   "wind": 5,
+   "gust": null,
+   "vis": "10+",
+   "ceiling": 21000,
+   "wx": null,
+   "obs": 1798239180
+  },
+  "ORD": {
+   "cat": "VFR",
+   "wind": 8,
+   "gust": null,
+   "vis": "10+",
+   "ceiling": null,
+   "wx": null,
+   "obs": 1798239060
+  },
+  "PHL": {
+   "cat": "VFR",
+   "wind": 14,
+   "gust": 21,
+   "vis": "10+",
+   "ceiling": null,
+   "wx": null,
+   "obs": 1798239240
+  },
+  "PHX": {
+   "cat": "VFR",
+   "wind": 0,
+   "gust": null,
+   "vis": "10+",
+   "ceiling": null,
+   "wx": null,
+   "obs": 1798239060
+  },
+  "SAN": {
+   "cat": "VFR",
+   "wind": 7,
+   "gust": null,
+   "vis": "10+",
+   "ceiling": null,
+   "wx": null,
+   "obs": 1798239060
+  },
+  "SEA": {
+   "cat": "VFR",
+   "wind": 9,
+   "gust": null,
+   "vis": "10+",
+   "ceiling": 17000,
+   "wx": null,
+   "obs": 1798239180
+  },
+  "SFO": {
+   "cat": "VFR",
+   "wind": 8,
+   "gust": null,
+   "vis": "10+",
+   "ceiling": null,
+   "wx": null,
+   "obs": 1798239360
+  },
+  "SLC": {
+   "cat": "VFR",
+   "wind": 4,
+   "gust": null,
+   "vis": "10+",
+   "ceiling": 6500,
+   "wx": null,
+   "obs": 1798239240
+  },
+  "TPA": {
+   "cat": "VFR",
+   "wind": 4,
+   "gust": null,
+   "vis": "10+",
+   "ceiling": 28000,
+   "wx": null,
+   "obs": 1798239180
   },
   "HNL": {
    "cat": "VFR",
-   "wind": 3,
-   "gust": null,
-   "vis": 8,
-   "ceiling": 3200,
-   "wx": "-RA",
-   "obs": 1798224780
+   "wind": 7,
+   "gust": 16,
+   "vis": "10+",
+   "ceiling": 5000,
+   "wx": null,
+   "obs": 1798239180
   }
  }
 }
